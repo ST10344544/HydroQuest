@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_login">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.hydroquest.HomeFragment"
+        android:label="@string/home" />
+    <fragment
+        android:id="@+id/navigation_quest"
+        android:name="com.example.hydroquest.QuestFragment"
+        android:label="@string/quest" />
+    <fragment
+        android:id="@+id/navigation_trends"
+        android:name="com.example.hydroquest.TrendsFragment"
+        android:label="@string/trends" />
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.hydroquest.SettingsFragment"
+        android:label="@string/settings" />
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="com.example.hydroquest.LoginFragment"
+        android:label="@string/login">
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_login"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
